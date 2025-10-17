@@ -1,0 +1,16 @@
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\bin\Debug\net9.0-windows\Encuesta salarial.exe
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\bin\Debug\net9.0-windows\Encuesta salarial.deps.json
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\bin\Debug\net9.0-windows\Encuesta salarial.runtimeconfig.json
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\bin\Debug\net9.0-windows\Encuesta salarial.dll
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\bin\Debug\net9.0-windows\Encuesta salarial.pdb
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta_salarial.Form1.resources
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.csproj.GenerateResource.cache
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.AssemblyInfoInputs.cache
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.AssemblyInfo.cs
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.csproj.CoreCompileInputs.cache
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.dll
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\refint\Encuesta salarial.dll
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.pdb
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\Encuesta salarial.genruntimeconfig.cache
+C:\Users\Pollito\Desktop\lbds2\Encuesta salarial\Encuesta salarial\obj\Debug\net9.0-windows\ref\Encuesta salarial.dll
